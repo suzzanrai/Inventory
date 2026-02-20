@@ -1,0 +1,14 @@
+﻿@model UnitVm
+
+@{
+    ViewBag.Title = "title";
+    Layout = "_Layout";
+}
+
+<form method="post">
+    Name : <input type="text" asp-for="Name" required/><br/>
+    Symbol : <input type="text" asp-for="Symbol"/><br/>
+    Description <input type="text" asp-for="Description"/><br/>
+    <span asp-validation-for="Description"></span><br/>
+    <button type="submit">Submit</button>
+</form>

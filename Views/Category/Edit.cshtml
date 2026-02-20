@@ -1,0 +1,15 @@
+@model CategoryEditVm
+
+@{
+    ViewBag.Title = "title";
+    Layout = "_Layout";
+}
+
+<h2>title</h2>
+<form method="post">
+    Name : <input type="text" asp-for="Name" required/><br/>
+    Description <input type="text" asp-for="Description"/><br/>
+    active <input type="checkbox" asp-for ="IsActive"/>
+    <span asp-validation-for="Description"></span><br/>
+    <button type="submit">Submit</button>
+</form>

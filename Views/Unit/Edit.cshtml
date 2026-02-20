@@ -1,0 +1,16 @@
+﻿@model UnitEditVm
+
+@{
+    ViewBag.Title = "title";
+    Layout = "_Layout";
+}
+
+<form method="post">
+    <input type="hidden" asp-for="Id"/>
+    Name : <input type="text" asp-for="Name" required/><br/>
+    Symbol : <input type="text" asp-for="Symbol"/><br/>
+    Description <input type="text" asp-for="Description"/><br/>
+    <span asp-validation-for="Description"></span><br/>
+    Active <input type="checkbox" asp-for="IsActive"/>
+    <button type="submit">Submit</button>
+</form>
